@@ -27,7 +27,7 @@ void UGSStaticMeshAssetGeneratorStack::OnCopyResultToStaticMesh_Implementation(U
 	EGeometryScriptOutcomePins Outcome;
 	UGeometryScriptLibrary_StaticMeshFunctions::CopyMeshToStaticMesh(GeneratedMesh, StaticMesh,
 		FGeometryScriptCopyMeshToAssetOptions(), FGeometryScriptMeshWriteLOD(),
-		Outcome, nullptr);
+		Outcome, true,nullptr);
 }
 
 
